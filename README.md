@@ -88,6 +88,20 @@ If you already use the [PC port](https://github.com/cheviman/segasonic-port/rele
 
 To update, replace `SegaSonic-Beta.wuhb`. What the game saves is in the `SegaSonic` folder and stays there.
 
+#### Playing in Cemu
+
+The game is made for the Wii U, but it also opens in [Cemu](https://cemu.info), the Wii U emulator for PC. It has been
+tried with version 2.6. You still need your own `sonic.zip`.
+
+1. In Cemu, choose **File > Open Cemu folder**. Inside it, open the `sdcard` folder, or create it if it is not there.
+   Cemu uses it as the console's SD card.
+2. Put your file at `sdcard/wiiu/apps/SegaSonic/sonic.zip`, creating the folders that are missing.
+3. Choose **File > Load** and open `SegaSonic-Beta.wuhb`. It can be in any folder.
+4. Set up your controller in **Options > Input settings**, as a Wii U GamePad.
+
+The first start prepares the graphics, as on the console. The settings and `segasonic.log` are also in
+`sdcard/wiiu/apps/SegaSonic/`. On a slow PC, the game can run below full speed and the music can slow down.
+
 ### Controls
 
 | Action | GamePad, Pro Controller | Wii Remote on its side |
@@ -148,19 +162,7 @@ The port's code is under the BSD 3-Clause License, in [LICENSE](LICENSE). That l
 its characters or its logos. The licenses of the other software it uses are in
 [THIRD-PARTY-LICENSES.txt](THIRD-PARTY-LICENSES.txt).
 
-
-
-
-
-
-
---------------------------------------------------------------------------------------------------------------------------
-
-
-
-
-
-
+---
 
 ## Español
 
@@ -249,6 +251,20 @@ Si ya usas el [port de PC](https://github.com/cheviman/segasonic-port/releases) 
 
 Para actualizar, reemplaza `SegaSonic-Beta.wuhb`. Lo que guarda el juego está en la carpeta `SegaSonic` y se
 conserva.
+
+#### Jugar en Cemu
+
+El juego está hecho para la Wii U, pero también se abre en [Cemu](https://cemu.info), el emulador de Wii U para PC. Se
+ha probado con la versión 2.6. También necesitas tu propio `sonic.zip`.
+
+1. En Cemu, elige **File > Open Cemu folder** (abrir la carpeta de Cemu). Dentro, abre la carpeta `sdcard`, o créala si
+   no está. Cemu la usa como la tarjeta SD de la consola.
+2. Pon tu archivo en `sdcard/wiiu/apps/SegaSonic/sonic.zip`, creando las carpetas que falten.
+3. Elige **File > Load** (cargar) y abre `SegaSonic-Beta.wuhb`. Puede estar en cualquier carpeta.
+4. Configura tu mando en **Options > Input settings** (ajustes de entrada), como Wii U GamePad.
+
+La primera vez se preparan los gráficos, igual que en la consola. Los ajustes y `segasonic.log` también quedan en
+`sdcard/wiiu/apps/SegaSonic/`. En un PC lento, el juego puede ir por debajo de su velocidad y la música puede ralentizarse.
 
 ### Controles
 
