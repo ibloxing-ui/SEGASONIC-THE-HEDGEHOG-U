@@ -162,7 +162,7 @@ its characters or its logos. The licenses of the other software it uses are in
 
 
 
-## Text In Español
+## Español
 
 Versión no oficial para Wii U de *SegaSonic The Hedgehog*, el arcade de SEGA de 1993. Funciona de forma nativa, sin
 emulador, y está basada en la versión 1.5.0 de [segasonic-port](https://github.com/cheviman/segasonic-port), el port de
